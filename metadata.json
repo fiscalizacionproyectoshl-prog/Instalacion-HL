@@ -1,0 +1,7 @@
+{
+  "name": "INSTALACIONES",
+  "description": "Aplicación móvil para el registro y gestión de instalaciones de medidores eléctricos.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
